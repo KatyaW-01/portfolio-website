@@ -19,3 +19,5 @@ http://localhost:5173/
 
 ### Visit Deployed Site Here:
 https://katyaw-01.github.io/portfolio-website/
+
+**All code written by me without the use of AI**
