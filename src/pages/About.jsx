@@ -5,7 +5,7 @@ function About(){
   return (
     <div>
         <NavBar/>
-        <div>
+        <div className="m-[20px]">
           <p>About me and contact me here</p>
         </div>
         <Footer/>

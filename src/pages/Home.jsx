@@ -1,12 +1,12 @@
 import NavBar from "../components/NavBar"
 import Footer from "../components/Footer"
-import '../styles/home.css'
+
 
 function Home() {
   return (
     <div>
       <NavBar />
-      <div className='home-component'>
+      <div className="m-[20px]">
         <p>home page </p>
       </div>
       <Footer />
