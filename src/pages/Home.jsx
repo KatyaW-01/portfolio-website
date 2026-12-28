@@ -7,7 +7,7 @@ function Home() {
     <div>
       <NavBar />
       <div className='home-component'>
-        <p>home page with about me</p>
+        <p>home page </p>
       </div>
       <Footer />
     </div>
