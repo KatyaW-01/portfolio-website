@@ -1,4 +1,5 @@
 import './App.css'
+
 import {Routes, Route} from "react-router-dom"
 import Home from './pages/Home'
 import Articles from './pages/Articles'
@@ -8,7 +9,7 @@ import Footer from './components/Footer'
 
 function App() {
   return (
-    <div className='app-div'>
+    <div className="m-0 p-0">
       <Routes>
         <Route path='/' element={<Home />}/>
         <Route path='/projects' element={<Projects />}/>

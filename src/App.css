@@ -1,10 +1,13 @@
-body {
-  height: 100%;
-  width: 100%;
-  margin:0;
-  padding:0;
-  /* background: linear-gradient( 180deg,#FFBFB4 50%,#fff0db 50%); */
-  background-color: #FFBFB4 
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-pink-200
+  }
+}
+
+@theme {
+  --color-pink-100: oklch(0.75 0.1 9);
 }
 
 
