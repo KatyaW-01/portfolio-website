@@ -1,13 +1,14 @@
 import NavBar from "../components/NavBar"
 import Footer from "../components/Footer"
+import ArticleModal from "../components/ArticleModal"
 
 
 function Articles() {
   return (
     <div>
-       <NavBar/>
+      <NavBar/>
       <div className="m-[20px]">
-        <p>links to Medium articles go here</p>
+        <ArticleModal />
       </div> 
       <Footer />
     </div>
